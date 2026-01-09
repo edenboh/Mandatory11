@@ -1,0 +1,12 @@
+URL: https://github.com/edenboh/Mandatory11/blob/main/.ipynb_checkpoints/Mandatory11-checkpoint.ipynb
+suggestions for improvement:
+- In Exercise 2, the notebook downloads and displays the first few rows of the datasets and provides a brief description for each dataset
+- In Exercise 3 and 4, notebook identifies and lists which columns in your dataset are qualitative and which are quantitative and Write a brief description of why each column is classified as qualitative or quantitative.
+- In Exercise 5, calculates the mean, median, and mode of a quantitative column and Create a simple plot (like a histogram or bar chart) to visualize the data using Matplotlib/Seaborn libraries
+- In Exercise 6, it identify columns that could be interesting for a specific type of analysis (e.g., trend analysis, group comparison) and explain your choice.
+Brief justification:
+- correctness: The submission correctly addresses all exercises outlined in the chapter content, loading datasets, performing initial analysis, identifying data types, conducting basic analysis, and developing observation skills. The only minor deduction is due to lack of clear sectioning/labeling of cells for each exercise.
+- readability: The code is generally readable, with comments explaining the purpose of each section. However, adding more comments to explain specific lines of code and improve the structure with markdown headings would enhance readability further.
+- performance: The code's performance is efficient for the given tasks. The operations are relatively simple and do not require significant optimization.
+- security: The code doesn't involve any security risks as it only reads and processes data from local files.
+
