@@ -1,0 +1,7 @@
+URL: https://github.com/edenboh/Mandatory11/blob/main/.ipynb_checkpoints/DailyChallenge.txt
+Brief justification:
+- correctness: The response directly addresses the prompt by presenting real-world case studies (IBM Watson Health and PathAI) where data analysis played a crucial role in healthcare diagnostics and treatment personalization. It describes the analyzed data, methods used, and the resulting outcomes and decisions, effectively demonstrating the significance of data analysis as requested in the prompt.
+- readability: N/A
+- performance: N/A
+- security: N/A
+
